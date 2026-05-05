@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jewish Music: Scales, Songs, and Sacred References</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============== HEADER ============== -->
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">A Music and Religion Final Project</p>
+      <h1 class="site-title">Jewish Music</h1>
+      <p class="site-subtitle">Scales, Songs, and Sacred References</p>
+      <nav class="site-nav">
+        <a href="#intro">Intro</a>
+        <span class="nav-sep">·</span>
+        <a href="#scales">Scales</a>
+        <span class="nav-sep">·</span>
+        <a href="#artists">Artists</a>
+        <span class="nav-sep">·</span>
+        <a href="#conclusion">Conclusion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ============== SECTION 1: INTRO ============== -->
+    <section id="intro" class="section">
+      <h2>Introduction</h2>
+      <hr class="thin-divider" />
+      <p class="intro-text">
+        This site looks at how Jewish musical identity shows up in two
+        places: in the scales that give Jewish music its recognizable
+        color, and in the lyrics of two famous Jewish American
+        songwriters who use Bible stories and rich Jewish traditions in
+        their music.
+      </p>
+    </section>
+
+    <!-- ============== SECTION 2: SCALES ============== -->
+    <!-- To edit a scale: change data-notes / data-frequencies on the
+         <article>, then update the <span class="note-pill"> labels and
+         the surrounding text. -->
+    <section id="scales" class="section">
+      <p class="kicker">Scales</p>
+      <h2>What Musical Scales “Sound Jewish”?</h2>
+      <hr class="thin-divider" />
+      <p class="section-intro">
+        Three scales, all written in C so they can be compared side by
+        side. Press <em>Preview scale</em> to hear each one!
+      </p>
+
+      <!-- ---------- SCALE A: Freygish ---------- -->
+      <article class="scale-card"
+               data-notes="C,Db,E,F,G,Ab,Bb,C"
+               data-frequencies="261.63,277.18,329.63,349.23,392.00,415.30,466.16,523.25">
+        <h3>C Freygish <span class="scale-alt">(Klezmer / Phrygian Dominant)</span></h3>
+
+        <div class="note-row">
+          <span class="note-pill">C</span>
+          <span class="note-pill">D♭</span>
+          <span class="note-pill">E</span>
+          <span class="note-pill">F</span>
+          <span class="note-pill">G</span>
+          <span class="note-pill">A♭</span>
+          <span class="note-pill">B♭</span>
+          <span class="note-pill">C</span>
+        </div>
+
+        <button class="preview-btn">Preview scale</button>
+
+        <div class="scale-text">
+          <p>
+            Freygish, also called the klezmer scale or phrygian dominant,
+            is the most instantly recognizable “Jewish-sounding” scale to
+            most listeners.
+          </p>
+
+          <p class="examples-label">Example: “Hava Nagila”</p>
+          <p>
+            “Hava Nagila” (“Let us rejoice”) is one of the most famous
+            religious Jewish songs in the world. The lyrics come from
+            Psalm 118:24: <em>this is the day the Lord has made; let us
+            rejoice and be glad in it.</em> The melody is in Freygish
+            from the very first phrase. It’s interesting how such an
+            uncommon and even slightly dark sounding scale can be used
+            in a song of joy!
+          </p>
+        </div>
+      </article>
+
+      <!-- ---------- SCALE B: Harmonic Minor ---------- -->
+      <article class="scale-card"
+               data-notes="C,D,Eb,F,G,Ab,B,C"
+               data-frequencies="261.63,293.66,311.13,349.23,392.00,415.30,493.88,523.25">
+        <h3>C Harmonic Minor</h3>
+
+        <div class="note-row">
+          <span class="note-pill">C</span>
+          <span class="note-pill">D</span>
+          <span class="note-pill">E♭</span>
+          <span class="note-pill">F</span>
+          <span class="note-pill">G</span>
+          <span class="note-pill">A♭</span>
+          <span class="note-pill">B</span>
+          <span class="note-pill">C</span>
+        </div>
+
+        <button class="preview-btn">Preview scale</button>
+
+        <div class="scale-text">
+          <p>
+            Harmonic minor is darker than natural minor and more common
+            than Freygish.
+          </p>
+
+          <p class="examples-label">Example: “Hatikvah” (Israel’s national anthem)</p>
+          <p>
+            “Hatikvah” (“The Hope”) has one of the more interesting
+            backstories in modern music. The lyrics come from a long 1878
+            poem called <em>Tikvatenu</em>, written by the Galician
+            Jewish poet Naftali Herz Imber. The melody was adapted around
+            1888 by Samuel Cohen, a Romanian Jewish immigrant to Ottoman
+            Palestine, who set Imber’s words to a tune he had grown up
+            hearing in a Romanian folk song called <em>Carul cu Boi</em>
+            (“The Ox Cart”).
+          </p>
+          <p>
+            “Hatikvah” is unusual among national anthems because it is
+            in a minor key. The line gathers tension as it rises, then
+            resolves down with that classic minor pull. The hope in the
+            title is a longing kind of hope that comes after centuries
+            of despair.
+          </p>
+          <p>
+            Despite the melody coming from a separate folk tune and
+            Israel starting off as a secular Jewish state, the tune has
+            become more than nationalistic. There are a wide variety of
+            views on the state of Israel within the religious Jewish
+            community, but Hatikvah for some represents the fulfillment
+            of religious prophecy. It shows that religion is often not
+            static. Especially within the realm of religious music,
+            tunes are often repurposed from secular to religious or
+            religious to secular!
+          </p>
+        </div>
+      </article>
+
+      <!-- ---------- SCALE C: Natural Minor ---------- -->
+      <article class="scale-card"
+               data-notes="C,D,Eb,F,G,Ab,Bb,C"
+               data-frequencies="261.63,293.66,311.13,349.23,392.00,415.30,466.16,523.25">
+        <h3>C Natural Minor</h3>
+
+        <div class="note-row">
+          <span class="note-pill">C</span>
+          <span class="note-pill">D</span>
+          <span class="note-pill">E♭</span>
+          <span class="note-pill">F</span>
+          <span class="note-pill">G</span>
+          <span class="note-pill">A♭</span>
+          <span class="note-pill">B♭</span>
+          <span class="note-pill">C</span>
+        </div>
+
+        <button class="preview-btn">Preview scale</button>
+
+        <div class="scale-text">
+          <p>
+            Natural minor is the most common of these scales. No raised
+            seventh, no lowered second. It is frequently used in
+            traditional religious Jewish prayers in the Ashkenazi
+            tradition.
+          </p>
+
+          <p class="examples-label">Featured example: “Avinu Malkeinu”</p>
+          <p>
+            <em>Avinu Malkeinu</em>, “Our Father, Our King,” is one of
+            the central prayers of the Jewish High Holidays. It is
+            recited on Rosh Hashanah and Yom Kippur, the days when, in
+            Jewish tradition, a person’s fate for the coming year is
+            being judged and sealed. The text is a long, repeating plea:
+            our Father, our King, hear our voice, have mercy on us,
+            write us in the book of life.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============== SECTION 3: ARTISTS ============== -->
+    <!-- To add an artist, copy a whole <article class="artist-card"> block
+         and edit the fields inside. -->
+    <section id="artists" class="section">
+      <p class="kicker">Songwriters</p>
+      <h2>Jewish American Artists and Religious Lyrics</h2>
+      <hr class="thin-divider" />
+      <p class="section-intro">
+        Two Jewish American songwriters whose lyrics quote scripture,
+        prayer, or specific Jewish concepts directly.
+      </p>
+
+      <!-- ---------- ARTIST 1: LEONARD COHEN ---------- -->
+      <article class="artist-card">
+        <div class="artist-header">
+          <figure class="artist-photo">
+            <img
+              src="images/leonard-cohen.jpg"
+              alt="Photograph of Leonard Cohen, 1988."
+              loading="lazy" />
+            <figcaption>Leonard Cohen, 1988. Source: Wikimedia Commons.</figcaption>
+          </figure>
+
+          <div class="artist-intro">
+            <h3 class="artist-name">Leonard Cohen</h3>
+            <p class="artist-bio">
+              Cohen grew up in a religious Jewish family in Montreal,
+              studied scripture closely his whole life, and used
+              religious themes in many of his songs.
+            </p>
+          </div>
+        </div>
+
+        <p class="song-title">“Hallelujah”</p>
+        <ul class="lyric-list">
+          <li>“I heard there was a secret chord<br />that David played and it pleased the Lord”</li>
+          <li>“you saw her bathing on the roof”</li>
+          <li>“she cut your hair”</li>
+        </ul>
+        <div class="explanation">
+          <p>
+            The verses of “Hallelujah” make numerous biblical references
+            within its lyrics. King David, in Jewish tradition, is the
+            author of the Psalms and the model of the musician whose
+            playing reaches G-d. The “secret chord that David played,
+            and it pleased the Lord” puts music itself inside the act
+            of worship.
+          </p>
+          <p>
+            In the next verse Cohen pivots to David’s failure: “you saw
+            her bathing on the roof” is the moment in 2 Samuel 11 when
+            David sees Bathsheba and sets a chain of betrayals in
+            motion. “She cut your hair” jumps to a different story,
+            Samson and Delilah in Judges 16, the strong man undone by
+            the woman he trusts. By the time the chorus arrives, the
+            word <em>hallelujah</em>, literally <em>praise G-d</em> in
+            Hebrew, is being sung over a portrait of human weakness.
+            That tension is the whole point.
+          </p>
+        </div>
+
+        <p class="song-title">“Who by Fire”</p>
+        <ul class="lyric-list">
+          <li>“and who by fire, who by water”</li>
+          <li>“who in her lonely slip, who by barbiturate”</li>
+        </ul>
+        <div class="explanation">
+          <p>
+            “Who by Fire” is a play on <em>Unetaneh Tokef</em>, one of
+            the most intense prayers of the Jewish High Holidays. The
+            traditional text asks: who shall live and who shall die,
+            who by fire and who by water, who by sword and who by beast.
+            Cohen modernizes it by mentioning barbiturates, accidents,
+            and ordinary modern ways of dying. It’s an update to the
+            traditional prayer.
+          </p>
+        </div>
+
+        <p class="song-title">“You Want It Darker”</p>
+        <ul class="lyric-list">
+          <li>“Hineni, hineni, I’m ready, my Lord”</li>
+        </ul>
+        <div class="explanation">
+          <p>
+            <em>Hineni</em>, Hebrew for “here I am,” is one of the most
+            loaded single words in the Hebrew Bible. It is what Abraham
+            says when G-d calls him before the binding of Isaac
+            (Genesis 22), what Moses says at the burning bush (Exodus
+            3), and what the prophet Isaiah says when G-d asks who will
+            go (Isaiah 6).
+          </p>
+        </div>
+      </article>
+
+      <!-- ---------- ARTIST 2: BOB DYLAN ---------- -->
+      <article class="artist-card">
+        <div class="artist-header">
+          <figure class="artist-photo">
+            <img
+              src="images/bob-dylan.jpg"
+              alt="Photograph of Bob Dylan at the 1963 March on Washington."
+              loading="lazy" />
+            <figcaption>Bob Dylan at the March on Washington, 1963. Photo by Rowland Scherman, U.S. Information Agency (public domain).</figcaption>
+          </figure>
+
+          <div class="artist-intro">
+            <h3 class="artist-name">Bob Dylan</h3>
+            <p class="artist-bio">
+              Bob Dylan’s birth name is Robert Zimmerman and he was
+              born to a Jewish family in Minnesota. Dylan was bar
+              mitzvahed in 1954 and has laced some of his songs with
+              Jewish themes.
+            </p>
+          </div>
+        </div>
+
+        <p class="song-title">“Highway 61 Revisited”</p>
+        <ul class="lyric-list">
+          <li>“G-d said to Abraham, ‘Kill me a son’”</li>
+        </ul>
+        <div class="explanation">
+          <p>
+            The song opens with a verse about the binding of Isaac.
+            It’s both humorous and relatively accurate to the biblical
+            story, although it is told with casual language. Of course
+            instead of Mount Moriah, in the song G-d tells Abraham to
+            kill his son on highway 61. This slightly absurd send-up of
+            the biblical account straddles the line between parody and
+            reverence for the story.
+          </p>
+        </div>
+
+        <p class="song-title">“Neighborhood Bully”</p>
+        <ul class="lyric-list">
+          <li>“Every empire that’s enslaved him is gone”</li>
+          <li>“He’s criticized and condemned for being alive”</li>
+        </ul>
+        <div class="explanation">
+          <p>
+            “Neighborhood Bully” is one of Dylan’s most direct songs
+            about Jewish history and Israel. The “bully” in the song
+            is Israel, but Dylan uses the term ironically. Instead of
+            presenting Israel as powerful for no reason, the song
+            describes a people who have been repeatedly exiled,
+            enslaved, attacked, and blamed for surviving. He uses the
+            term “bully” to highlight the absurdity of those who
+            relentlessly hate Israel. Many lyrics in the song make it
+            not just about the political project of Israel but the
+            history of the Jewish people. The lyric “criticized and
+            condemned for being alive” makes the song more about the
+            Jewish experience of survival itself. The miracle of
+            Jewish people’s survival throughout history is emphasized
+            in many Jewish religious practices.
+          </p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ============== SECTION 4: CONCLUSION ============== -->
+    <section id="conclusion" class="section">
+      <h2>Conclusion</h2>
+      <hr class="thin-divider" />
+      <p class="reflection-text">
+        What makes music Jewish? Is it the sound, the lyrics, or its
+        use in prayer? I think it can be a mixture of the three.
+        Sometimes it is Jewish through the sound. Some songs feel
+        connected to klezmer, prayer, or old Jewish traditional tunes.
+        Other times it is Jewish through the lyrics, like Cohen and
+        Dylan using David, Abraham, Samson, prayer, G-d, and Jewish
+        history within their music even if simply using it as a
+        reference. It can also be Jewish through tradition, meaning
+        the way a melody is used in synagogue, or by Jewish
+        communities over time. Jewish music is not just one exact
+        sound or one exact topic. It can come from the notes, the
+        words, the religious setting, or the history behind the music.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <hr class="thin-divider" />
+      <p>Final project · Music and Religion</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

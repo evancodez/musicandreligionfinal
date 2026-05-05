@@ -1,0 +1,409 @@
+/* =========================================================
+   Jewish Music — Final Project
+   Warm, paper-like, student-made feel.
+   Edit colors in :root below to recolor the whole site.
+   ========================================================= */
+
+:root {
+  --paper:        #f4ede0;   /* warm off-white background */
+  --paper-edge:   #ebe2d1;   /* slightly darker paper for cards */
+  --paper-deep:   #e3d9c2;   /* still darker, used for accents */
+  --ink:          #2e2a25;   /* dark charcoal/brown text */
+  --ink-soft:     #5a5048;   /* muted body text */
+  --burgundy:     #7a2e2e;   /* main accent */
+  --navy:         #2e3a5c;   /* secondary accent */
+  --gold:         #a98432;   /* highlight accent */
+  --rule:         #c9bfa9;   /* thin divider color */
+
+  --serif:  Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --sans:   "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.7;
+  /* a faint paper texture using stacked gradients */
+  background-image:
+    radial-gradient(rgba(120,90,40,0.04) 1px, transparent 1px),
+    radial-gradient(rgba(120,90,40,0.03) 1px, transparent 1px);
+  background-size: 3px 3px, 7px 7px;
+  background-position: 0 0, 1px 2px;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  padding: 64px 0 30px;
+  text-align: center;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 12px;
+  position: relative;
+}
+
+/* a faint gold rule under the title block */
+.site-header::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: var(--gold);
+  margin: 22px auto 0;
+  opacity: 0.7;
+}
+
+.eyebrow {
+  font-family: var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.72rem;
+  color: var(--gold);
+  margin: 0 0 14px;
+}
+
+.site-title {
+  font-family: var(--serif);
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--burgundy);
+  letter-spacing: 0.5px;
+}
+
+.site-subtitle {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  margin: 8px 0 22px;
+  font-size: 1.15rem;
+}
+
+.site-nav {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+.site-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 1px;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.site-nav a:hover {
+  color: var(--burgundy);
+  border-bottom-color: var(--burgundy);
+}
+
+.nav-sep {
+  color: var(--rule);
+  margin: 0 8px;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 44px 0;
+}
+
+.kicker {
+  font-family: var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: 0.72rem;
+  color: var(--gold);
+  margin: 0 0 6px;
+}
+
+.section h2 {
+  font-family: var(--serif);
+  font-size: 1.85rem;
+  color: var(--navy);
+  margin: 0 0 8px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.section h3 {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  color: var(--ink);
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.thin-divider {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 0 0 24px;
+}
+
+.section-intro {
+  color: var(--ink-soft);
+  font-style: italic;
+  margin-bottom: 26px;
+}
+
+.intro-text {
+  font-size: 1.08rem;
+}
+
+/* drop-cap on the very first paragraph of the intro */
+#intro .intro-text:first-of-type::first-letter {
+  font-family: var(--serif);
+  float: left;
+  font-size: 3.2rem;
+  line-height: 0.9;
+  padding: 6px 10px 0 0;
+  color: var(--burgundy);
+  font-weight: 600;
+}
+
+/* ---------- Scale cards ---------- */
+.scale-card {
+  background: var(--paper-edge);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 22px 24px;
+  margin-bottom: 26px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.02), 0 6px 18px rgba(80,55,20,0.04);
+}
+
+.scale-alt {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.note-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 16px;
+}
+
+.note-pill {
+  display: inline-block;
+  min-width: 38px;
+  text-align: center;
+  padding: 6px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--paper);
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  color: var(--ink);
+  transition: background 180ms ease, color 180ms ease,
+              border-color 180ms ease, transform 180ms ease;
+}
+
+/* highlight added by JS while previewing */
+.note-pill.active {
+  background: var(--gold);
+  color: var(--paper);
+  border-color: var(--gold);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(169, 132, 50, 0.35);
+}
+
+.preview-btn {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  background: var(--paper);
+  color: var(--burgundy);
+  border: 1px solid var(--burgundy);
+  padding: 7px 16px;
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 0.4px;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.preview-btn:hover {
+  background: var(--burgundy);
+  color: var(--paper);
+}
+
+.preview-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.scale-text {
+  margin-top: 18px;
+  color: var(--ink-soft);
+}
+
+.scale-text p,
+.scale-text ul { margin: 12px 0; }
+
+.scale-text p { color: var(--ink); }
+
+.examples-label {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--burgundy);
+  margin-bottom: 0 !important;
+  margin-top: 18px !important;
+  font-size: 1.02rem;
+}
+
+.scale-text ul {
+  padding-left: 20px;
+}
+
+/* ---------- Artist cards ---------- */
+.artist-card {
+  border-top: 1px solid var(--rule);
+  padding: 32px 0 8px;
+}
+
+.artist-card:first-of-type {
+  border-top: none;
+  padding-top: 8px;
+}
+
+/* layout for the photo + name/bio block */
+.artist-header {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 14px;
+}
+
+.artist-photo {
+  margin: 0;
+}
+
+.artist-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  /* a thin paper-mat effect */
+  padding: 6px;
+  background: var(--paper);
+  box-shadow: 0 2px 8px rgba(60, 40, 20, 0.10);
+  filter: sepia(8%) contrast(0.98);
+}
+
+.artist-photo figcaption {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  margin-top: 8px;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+.artist-intro {
+  padding-top: 4px;
+}
+
+.artist-name {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  color: var(--burgundy);
+  margin: 0 0 8px;
+  letter-spacing: 0.3px;
+}
+
+.artist-bio {
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.song-title {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--navy);
+  margin: 22px 0 6px;
+  font-size: 1.1rem;
+}
+
+.lyric-list {
+  list-style: none;
+  padding: 4px 0;
+  margin: 6px 0 14px;
+  border-left: 3px solid var(--burgundy);
+  background: linear-gradient(
+    to right,
+    rgba(122, 46, 46, 0.04),
+    transparent 60%
+  );
+}
+
+.lyric-list li {
+  padding: 6px 14px;
+  font-family: var(--serif);
+  color: var(--ink);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.lyric-list li + li {
+  border-top: 1px dashed var(--rule);
+}
+
+.explanation {
+  color: var(--ink-soft);
+}
+
+.explanation p { margin: 10px 0; }
+
+/* ---------- Conclusion ---------- */
+.reflection-text {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--ink);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 30px 0 60px;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.site-footer .thin-divider {
+  margin-bottom: 18px;
+}
+
+/* ---------- Responsive tweaks ---------- */
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .site-title { font-size: 2.2rem; }
+  .site-subtitle { font-size: 1.05rem; }
+  .section h2 { font-size: 1.5rem; }
+  .container { padding: 0 18px; }
+  .scale-card { padding: 16px; }
+  .note-pill { min-width: 34px; padding: 5px 10px; font-size: 0.9rem; }
+
+  /* stack photo above the name/bio on small screens */
+  .artist-header {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .artist-photo {
+    max-width: 180px;
+  }
+}
